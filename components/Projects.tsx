@@ -4,17 +4,17 @@ import { motion } from "framer-motion";
 export default function Projects() {
   const projects = [
     {
-      title: "Career Hub (Job Portal)",
-      description:
-        "A full-stack job portal where recruiters can post jobs, manage applicants, and users can apply for jobs.",
-      tech: ["React", "Node.js", "Express", "MongoDB"],
-    },
-    {
-      title: "To-Do App",
-      description:
-        "A simple task management app to add, update, and delete daily tasks efficiently.",
-      tech: ["React", "JavaScript", "CSS"],
-    },
+  title: "NexTask - AI-Powered Project Management System",
+  description:
+    "An AI-powered project management platform that automatically breaks projects into manageable tasks, assigns tasks to team members, and tracks project progress through an interactive Kanban board.",
+  tech: ["React", "Python FastAPI", "MongoDB", "REST API", "Gemini AI"],
+},
+{
+  title: "SmartExp – AI-Powered Expense Tracker",
+  description:
+    "Developed an AI-powered expense tracker with categorized expense management, analytics dashboards, and chatbot support. Built secure FastAPI APIs and interactive React.js dashboards with Chart.js.",
+  tech: ["React.js", "FastAPI", "PostgreSQL", "Chart.js", "JWT"],
+},
   ];
 
   return (

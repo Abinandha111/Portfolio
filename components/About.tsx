@@ -20,9 +20,9 @@ export default function About() {
         </h2>
 
         <p className="text-gray-300 leading-8">
-          I am Abinandha, a Computer Science graduate passionate about
-          building modern full-stack applications using React, Next.js,
-          Node.js, Express.js, and MongoDB.
+         I am Abinandha, a Computer Science graduate passionate about
+          building AI-powered full-stack applications like NexTask and
+          SmartExp using React, FastAPI, and modern technologies.
           <br /><br />
           I enjoy creating clean UI, solving problems, and continuously
           learning new technologies to improve my skills.
